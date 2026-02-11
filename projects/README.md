@@ -8,10 +8,16 @@ For each project, the following subdirectories are used:
 
 - `01_planning/`: Planning documents, including background, objectives, and target audience.
 - `02_pre_design/`: High-level design, including chapter structure and learning goals (ADDIE/ARCS).
-- `03_detailed_design/`: Detailed outlines at the section and slide level.
-- `04_text_content/`: Actual text content for slides (bullet points, summary lines).
-- `05_layout_spec/`: Visual layout specifications and diagram designs.
-- `06_svg/`: Generated SVG files ready for PowerPoint integration.
+- `03_detailed_design/`: Detailed outlines at the section and slide level. (File per chapter: `chXX_outlines.md`)
+- `04_text_content/`: Actual text content for slides (bullet points, summary lines). (File per chapter: `chXX_texts.md`)
+- `05_layout_spec/`: Visual layout specifications and diagram designs. (File per chapter: `chXX_specs.md`)
+- `06_svg/`: Generated SVG files ready for PowerPoint integration. (File per slide: `chXX_sYY.svg`)
+
+## Design Constraints
+- **Volume**: Each chapter should consist of 10 to 20 slides.
+- **Granularity**:
+    - Step 04 and 05: One file per chapter.
+    - Step 06: One file per slide (SVG).
 
 ## How to use
 

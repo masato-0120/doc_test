@@ -1,0 +1,25 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+
+  <!-- Decorative Elements -->
+  <rect x="0" y="0" width="1280" height="10" fill="#0078D4"/>
+
+  <!-- Title -->
+  <text x="640" y="360" font-family="Meiryo, sans-serif" font-size="60" text-anchor="middle" fill="#333333" font-weight="bold">
+    非エンジニアのための
+  </text>
+  <text x="640" y="440" font-family="Meiryo, sans-serif" font-size="80" text-anchor="middle" fill="#0078D4" font-weight="bold">
+    AIエディタ活用入門
+  </text>
+
+  <!-- Subtitle -->
+  <text x="640" y="550" font-family="Meiryo, sans-serif" font-size="30" text-anchor="middle" fill="#666666">
+    AI時代の「新しい読み書き」を身につける
+  </text>
+
+  <!-- Footer -->
+  <text x="1240" y="690" font-family="Meiryo, sans-serif" font-size="20" text-anchor="end" fill="#999999">
+    Chapter 1: AIエディタが変える「これからの働き方」
+  </text>
+</svg>
